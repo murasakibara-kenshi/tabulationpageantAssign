@@ -1,0 +1,32 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    padding: 10px;
+    background: linear-gradient(rgb(27, 80, 94), rgb(125, 223, 141));
+    background-repeat: no-repeat;
+}
+h1{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    padding: 5px;
+}
+.pageant{
+    display: flex;
+    border: 2px solid black;
+}
+.contestant1 h2, .contestant2 h2, .contestant3 h2, .contestant4 h2{
+    padding: 10px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border: 2px solid black;
+}
+table{
+    padding: 5px;
+    border: 2px solid black;
+}
+table tr td{
+    font-weight: bold;
+    padding: 5px;
+}
